@@ -12,6 +12,10 @@
 - **Trade — `Ctrl+D`**: busca de trade a partir do item.
 - **Resumo**: resumo dos valores encontrados.
 - **Vale vender**: indicação do que compensa vender.
+- **Filtro**: aba **Filtro** para ajustar e gerar seu filtro de itens.
+- **Build**: aba **Build** da sua build — use **Gerar link** para gerar o link e compartilhar.
+- **Parceiros**: seção **Parceiros**, com destaque para a **RDN**.
+- **Aviso de atualização**: o Divine Eye avisa quando uma nova versão está disponível.
 
 ### Download
 
@@ -35,6 +39,10 @@ Entre no Discord: https://discord.gg/n2mtHXNnwU
 - **Trade — `Ctrl+D`**: trade search from an item.
 - **Resumo (Summary)**: summary of the values found.
 - **Vale vender (Worth selling)**: highlights what is worth selling.
+- **Filter (Filtro)**: **Filter** tab to adjust and generate your item filter.
+- **Build**: **Build** tab for your build — use **Generate link (Gerar link)** to generate the link and share it.
+- **Partners (Parceiros)**: **Partners** section, featuring **RDN**.
+- **Update notice (aviso de atualização)**: Divine Eye lets you know when a new version is available.
 
 ### Download
 
